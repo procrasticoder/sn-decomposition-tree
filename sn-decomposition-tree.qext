@@ -1,0 +1,12 @@
+{
+  "name": "sn-decomposition-tree",
+  "version": "0.1.0",
+  "description": "",
+  "author": {
+    "name": "Ankur Mishra",
+    "email": "87723288+procrasticoder@users.noreply.github.com"
+  },
+  "icon": "extension",
+  "type": "visualization",
+  "supernova": true
+}
